@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company>
+    <name>Tech Solutions Inc.</name>
+    <founded>2010</founded>
+    <headquarters>
+        <city>San Francisco</city>
+        <state>California</state>
+        <country>USA</country>
+    </headquarters>
+    <employees count="150">
+        <department id="1" name="Engineering">
+            <manager>
+                <name>Alice Johnson</name>
+                <email>alice@techsolutions.com</email>
+            </manager>
+            <team>
+                <employee id="101">
+                    <name>Bob Smith</name>
+                    <position>Senior Developer</position>
+                    <skills>
+                        <skill level="expert">JavaScript</skill>
+                        <skill level="advanced">Python</skill>
+                        <skill level="intermediate">Go</skill>
+                    </skills>
+                </employee>
+                <employee id="102">
+                    <name>Carol Davis</name>
+                    <position>Frontend Developer</position>
+                    <skills>
+                        <skill level="expert">React</skill>
+                        <skill level="expert">CSS</skill>
+                        <skill level="advanced">TypeScript</skill>
+                    </skills>
+                </employee>
+            </team>
+        </department>
+        <department id="2" name="Marketing">
+            <manager>
+                <name>David Wilson</name>
+                <email>david@techsolutions.com</email>
+            </manager>
+            <team>
+                <employee id="201">
+                    <name>Eva Brown</name>
+                    <position>Marketing Manager</position>
+                    <campaigns>
+                        <campaign status="active">Product Launch 2024</campaign>
+                        <campaign status="planning">Brand Refresh</campaign>
+                    </campaigns>
+                </employee>
+            </team>
+        </department>
+    </employees>
+    <products>
+        <product id="P001" category="Software">
+            <name>CloudSync Pro</name>
+            <version>3.2.1</version>
+            <features>
+                <feature>Real-time synchronization</feature>
+                <feature>End-to-end encryption</feature>
+                <feature>Cross-platform support</feature>
+            </features>
+        </product>
+        <product id="P002" category="Hardware">
+            <name>SecureHub Router</name>
+            <version>v2.0</version>
+            <specs>
+                <spec name="CPU" value="Quad-core 1.7GHz"/>
+                <spec name="RAM" value="2GB DDR4"/>
+                <spec name="Storage" value="128GB SSD"/>
+            </specs>
+        </product>
+    </products>
+</company>
